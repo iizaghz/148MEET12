@@ -23,13 +23,13 @@
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/08a80af6-9d0d-4103-8e53-0011076e0e33" />
 
 ### POST Genre
-<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/55555033-9b8b-415c-83e5-abf811d73eb1" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/44d17b32-20ed-4d07-8275-49b941d47d25" />
 
 ### GET Genre
-<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/255eb68c-7594-4067-a6f0-943d7a38c8e7" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/c9eeb9c7-861a-4efd-ae36-afff6c152556" />
 
 ### PUT Genre
-<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/d868f4d5-439a-4785-ae9a-cda678780a3f" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/009fb158-1240-49e1-ad27-0676fe056133" />
 
 ### DELETE Genre
-<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/9b12343b-f680-4cbf-a93e-f974676dc0ad" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/84b97abd-d74f-45b2-a897-d11331dc9949" />

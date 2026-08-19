@@ -1,5 +1,5 @@
 const express = require("express");
-const connectDatabase = require("./models"); 
+const connectDatabase = require("./config/db");
 
 const app = express();
 

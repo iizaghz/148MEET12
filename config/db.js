@@ -6,13 +6,12 @@ async function connectDB() {
         console.log('Database connection successfully');
 
         await db.sequelize.sync({ alter: false });
-        console.log('Database synchronized ');
+        console.log('Database synchronized');
 
     } catch (error) {
-        console.error('Database connection failed:', err.message);
-        process.exit(1);
+        console.error('Database connection failed:', error.message);
+        throw error;
     }
 }
 
 module.exports = connectDB;
-    
